@@ -1,1 +1,27 @@
-Welcome to the github-slideshow wiki!
+* プロジェクト名  
+SynchroAZ
+
+* 紹介サイト  
+https://5saz.com/
+
+* 概要  
+スマートグラスによるビデオ会議システム		
+
+* 詳細
+  * スマートグラス側  
+製品名	vuzix M400  
+os	android 9.0(一部8.0）  
+  * 本部側（非スマートグラス側）  
+windowsアプリ  
+Androidアプリ  
+webアプリ  
+
+* 画像エンジン  
+zoom sdk（ライセンス契約済み） 	
+
+* 主な仕様  
+スマートグラスはあくまで紐付けられた固定のルームにゲストとして入室するのみ		
+
+
+
+
