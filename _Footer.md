@@ -1,1 +1,1 @@
-costom footer.
+SynchroAZ project.
